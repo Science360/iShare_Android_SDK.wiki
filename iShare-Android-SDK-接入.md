@@ -62,8 +62,38 @@ iShare 激励玩家的分享，这些分享是通过 微信，QQ 以及新浪微
        <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
        ...`
 
-3）接入SDK
+* 接入SDK
 
-  玩家登录，玩家消费，个人中心，分享
+    `ShareRequest SR = new ShareRequest(this.getApplicationContext());  // 初始化iShare 对象`
 
-4 建立游戏，上传游戏包和签名
+    `SR.setCallBack(this);  // 设置callback 调用接口，需要实现接口“HttpInterfaceUitl”。该回掉可以不用实现`
+    
+    `// 注册iShare 对象`
+
+    `// playerAccount 玩家在游戏中的唯一账号标识 （必须）`
+
+    `// gameZone  玩家所在游戏区信息  （可填）`
+
+    `// playerPhoneNumber 玩家电话号码  (可填)`
+
+    `// wetchatAppId 微信开放平台APP ID （必须）`
+
+    `// QQAppId QQ 开放平台APP ID （必须）`
+
+    `// SinaWeiboAppid  新浪微博 APP ID （必须）`
+
+
+    `SR.regist(playerAccount,gameZone,playerPhoneNumber,wetchatAppId,QQAppId,SinaWeiboAppid  );`
+
+    
+    `// 玩家有充值行为时，调用该接口，告诉iShare 平台，完成充值信息记录，和返利计算`
+
+    `SR.rechangeMoney(cash);`
+
+    `// 当玩家点击游戏中的分享，返利信息时调用该接口，启动iShare 分享，返利个人界面。`
+
+   `SR.playercenter()`
+
+### 4 建立游戏，上传游戏包和签名
+    请移步到 CP 平台，按平台需求上传游戏内容。 Http://cp.ishare010.com
+
