@@ -17,7 +17,8 @@
   请访问官网 http://www.ishare010.com
 
 # 三 接入流程
-      1 CP 账号注册  ==>  2 社交平台注册  ==> 3 SDK 接入 ==> 4 建立游戏，上传游戏包和签名   ==> 5 游戏审核  ==>6 游戏上线
+      1 CP 账号注册  ==>  2 社交平台注册  ==> 3 SDK 接入 ==> 4 建立游戏，上传游戏包和签名
+      5 游戏审核  ==>6 游戏上线
 
 ## 1 CP 账号注册 
 通过 iShare 的CP平台注册一个账号(http://cp.ishare010.com)，注册之后 iShare 运营人员，会根据注册者注册信息，主动联系您。请在运营人员的引导下完成剩余公司相关信息录入。
@@ -47,24 +48,19 @@ iShare 激励玩家的分享，这些分享是通过 微信，QQ 以及新浪微
 
 
 
-3 SDK接入
-1) iShare Lib  包引入
+## 3 SDK接入
+* iShare Lib  包引入
+   从GitHub 下载 iShare Lib 包 （[SDK 地址](https://github.com/Science360/iShare_Android_SDK)），将压缩包中的 jar 包解压到游戏工程的 libs 目录下。
 
-   从GitHub 下载 iShare Lib 包 （下载地址），将压缩包中的 jar 包解压到游戏工程的 libs 目录下。
+* 在AndroidManifest.xml 中添加以下权限
 
-2) 在AndroidManifest.xml 中添加以下权限
+      `<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+       <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+       <uses-permission android:name="android.permission.INTERNET" />
+       <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+       <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />`
 
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 
-   <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-
-    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
-
-    <uses-permission android:name="android.permission.INTERNET" />
-
- <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-
-<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 
 
 
