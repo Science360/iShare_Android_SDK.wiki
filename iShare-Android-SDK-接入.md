@@ -54,17 +54,13 @@ iShare 激励玩家的分享，这些分享是通过 微信，QQ 以及新浪微
 
 * 在AndroidManifest.xml 中添加以下权限
 
-      `<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+      `...
+       <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
        <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
        <uses-permission android:name="android.permission.INTERNET" />
        <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-       <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />`
-
-
-
-
-
-   
+       <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+       ...`
 
 3）接入SDK
 
