@@ -87,11 +87,17 @@ iShare 激励玩家的分享，这些分享是通过 微信，QQ 以及新浪微
 
     
     `// 玩家角色信息，玩家创建角色时调用，角色信息会在玩家个人页面显示`
+
     `SR.addrole(nickname,occupation,gameremark,rolecode,rolelevel)`
+
     `//  @param nickname 游戏角色昵称`
+
     `//  @param occupation 游戏角色职业`
+
     `//  @param gameremark 备注信息`
+
     `//  @param rolecode 角色编码`
+
     `//	 @param rolelevel 游戏角色等级`
 
      
