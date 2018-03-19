@@ -86,7 +86,16 @@ iShare 激励玩家的分享，这些分享是通过 微信，QQ 以及新浪微
     `SR.regist(playerAccount,gameZone,playerPhoneNumber,wetchatAppId,QQAppId,SinaWeiboAppid  );`
 
     
-    `// 玩家有充值行为时，调用该接口，告诉iShare 平台，完成充值信息记录，和返利计算`
+    `// 玩家角色信息，玩家创建角色时调用，角色信息会在玩家个人页面显示`
+    `SR.addrole(nickname,occupation,gameremark,rolecode,rolelevel)`
+    `//  @param nickname 游戏角色昵称`
+    `//  @param occupation 游戏角色职业`
+    `//  @param gameremark 备注信息`
+    `//  @param rolecode 角色编码`
+    `//	 @param rolelevel 游戏角色等级`
+
+     
+    `// 玩家有充值行为时，调用该接口，告诉iShare 平台，完成充值信息记录，和返利计算`    
 
     `SR.rechangeMoney(cash);`
 
